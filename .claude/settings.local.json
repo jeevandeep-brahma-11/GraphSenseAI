@@ -1,0 +1,10 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(python -c \"import sys; print\\(sys.version\\); import cv2, numpy, pydantic, fastapi; print\\('cv2', cv2.__version__\\); print\\('pydantic', pydantic.VERSION\\); print\\('fastapi', fastapi.__version__\\)\")",
+      "Bash(pip install *)",
+      "Bash(python -m tests.test_pipeline)",
+      "Bash(python -c \"from graph_extractor.api.main import app; print\\([r.path for r in app.routes if hasattr\\(r, 'path'\\)]\\)\")"
+    ]
+  }
+}
